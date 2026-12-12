@@ -87,3 +87,4 @@ We will be testing out the [List all Public Repositories of a User](https://docs
 # **Congratulations!**
 
 You've successfully integrated GitHub’s API with Tool Studio. This opens up a variety of automation and integration possibilities within your GitHub organization.
+
