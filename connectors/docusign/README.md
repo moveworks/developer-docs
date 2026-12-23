@@ -1,7 +1,7 @@
 ---
 availability: VALIDATED
 description: A JWT based connector for Docusign.
-logo: https://mw-marketplace-assets.web.app/content/dam/moveworksprogram/v2/logos/integration-logos/docusign-integration-logo-primary.svg
+logo: https://marketplace.moveworks.com/content/dam/moveworksprogram/v2/logos/integration-logos/docusign-integration-logo-primary.svg
 name: Docusign
 ---
 

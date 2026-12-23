@@ -1,7 +1,7 @@
 ---
 availability: IDEA
 description: Connect your Moveworks AI Assistant to the Moveworks Data API for analytics, conversation data, and plugin insights.
-logo: https://mw-marketplace-assets.web.app/content/dam/moveworksprogram/v2/logos/integration-logos/moveworks-integration-logo-primary.svg
+logo: https://marketplace.moveworks.com/content/dam/moveworksprogram/v2/logos/integration-logos/moveworks-integration-logo-primary.svg
 name: Moveworks Data API
 ---
 ## Introduction

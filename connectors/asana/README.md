@@ -1,6 +1,6 @@
 ---
 availability: VALIDATED
-logo: https://mw-marketplace-assets.web.app/content/dam/moveworksprogram/v2/logos/integration-logos/asana-integration-logo-primary.svg
+logo: https://marketplace.moveworks.com/content/dam/moveworksprogram/v2/logos/integration-logos/asana-integration-logo-primary.svg
 name: Asana
 ---
 

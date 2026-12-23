@@ -1,5 +1,5 @@
 ---
 availability: BUILT_IN
-logo: https://mw-marketplace-assets.web.app/content/dam/moveworksprogram/v2/logos/integration-logos/jive-integration-logo-primary1.svg
+logo: https://marketplace.moveworks.com/content/dam/moveworksprogram/v2/logos/integration-logos/jive-integration-logo-primary1.svg
 name: Jive
 ---
