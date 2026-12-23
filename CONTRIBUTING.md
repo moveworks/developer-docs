@@ -136,8 +136,9 @@ logo: <insert_url_here>
   - Must be a PNG
   - Delete the `logo` field.
 
-- **Option B:** Contact the Marketplace team in `#marketplace-content-operations` to upload to Adobe AEM
-  - They will provide you with the hosted logo URL
+- **Option B:** Contact the Marketplace team in `#marketplace-content-operations` to host it on the Marketplace asset CDN
+  - They will provide you with the hosted logo URL (`https://mw-marketplace-assets.web.app/...`)
+  - Do not use `www.moveworks.com` URLs: moveworks.com and its AEM instance are retired on June 30, 2027
 
 ### Fill in the required fields
 

@@ -1,5 +1,5 @@
 ---
 availability: BUILT_IN
-logo: https://www.moveworks.com/content/dam/moveworksprogram/v2/logos/integration-logos/cherwell-integration-logo-primary.svg
+logo: https://mw-marketplace-assets.web.app/content/dam/moveworksprogram/v2/logos/integration-logos/cherwell-integration-logo-primary.svg
 name: Cherwell
 ---

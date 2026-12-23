@@ -1,7 +1,7 @@
 ---
 availability: IDEA
 description: Connect your Moveworks AI Assistant to your UKG Pro WFM (Workforce Management) instance.
-logo: https://www.moveworks.com/content/dam/moveworksprogram/v2/logos/integration-logos/ukg-integration-logo-primary.svg?dewdwkehfbwfrf
+logo: https://mw-marketplace-assets.web.app/content/dam/moveworksprogram/v2/logos/integration-logos/ukg-integration-logo-primary.svg
 name: UKG Pro WFM
 ---
 ## Introduction
