@@ -1,6 +1,6 @@
 ---
 availability: VALIDATED
-logo: https://www.moveworks.com/content/dam/moveworksprogram/v2/logos/integration-logos/workday.png
+logo: https://marketplace.moveworks.com/content/dam/moveworksprogram/v2/logos/integration-logos/workday.png
 name: Workday
 ---
 # **Introduction**
